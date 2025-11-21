@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 3 - Interactive Buttons</title>
+</head>
+<body>
+
+<!-- Name: Muhammad UsmanBin Naeem | Roll No: 25I-2174 | Section : C -->
+
+<h1 style="text-align:center;">Task 3: JavaScript Interactive Buttons</h1>
+
+<h2 style="text-align:center;">Student Information Table</h2>
+
+<table style="width:80%; margin:0 auto; border-collapse:collapse; border:3px solid #333;">
+
+    <tr>
+        <th style="background-color:#222; color:white; padding:12px; font-size:18px;">Student ID</th>
+        <th style="background-color:#222; color:white; padding:12px; font-size:18px;">Name</th>
+        <th style="background-color:#222; color:white; padding:12px; font-size:18px;">Age</th>
+        <th style="background-color:#222; color:white; padding:12px; font-size:18px;">Gender</th>
+        <th style="background-color:#222; color:white; padding:12px; font-size:18px;">Marks</th>
+        <th style="background-color:#222; color:white; padding:12px; font-size:18px;">City</th>
+    </tr>
+
+    <tr>
+        <td style="padding:10px; text-align:center;">001</td>
+        <td style="padding:10px; text-align:center;">Usman Khan</td>
+        <td style="padding:10px; text-align:center;">20</td>
+        <td style="padding:10px; text-align:center;">Male</td>
+        <td style="padding:10px; text-align:center;">95</td>
+        <td style="padding:10px; text-align:center;">Islamabad</td>
+    </tr>
+
+    <tr>
+        <td style="padding:10px; text-align:center;">002</td>
+        <td style="padding:10px; text-align:center;">Billi Eilish</td>
+        <td style="padding:10px; text-align:center;">19</td>
+        <td style="padding:10px; text-align:center;">Female</td>
+        <td style="padding:10px; text-align:center;">92</td>
+        <td style="padding:10px; text-align:center;">Lahore</td>
+    </tr>
+
+    <tr>
+        <td style="padding:10px; text-align:center;">003</td>
+        <td style="padding:10px; text-align:center;">Babar Azam</td>
+        <td style="padding:10px; text-align:center;">21</td>
+        <td style="padding:10px; text-align:center;">Male</td>
+        <td style="padding:10px; text-align:center;">100</td>
+        <td style="padding:10px; text-align:center;">Lahore</td>
+    </tr>
+
+    <tr>
+        <td style="padding:10px; text-align:center;">004</td>
+        <td style="padding:10px; text-align:center;">MESSI</td>
+        <td style="padding:10px; text-align:center;">18</td>
+        <td style="padding:10px; text-align:center;">Male</td>
+        <td style="padding:10px; text-align:center;">100</td>
+        <td style="padding:10px; text-align:center;">Peshawar</td>
+    </tr>
+
+    <tr>
+        <td style="padding:10px; text-align:center;">005</td>
+        <td style="padding:10px; text-align:center;">Shakira</td>
+        <td style="padding:10px; text-align:center;">22</td>
+        <td style="padding:10px; text-align:center;">Female</td>
+        <td style="padding:10px; text-align:center;">90</td>
+        <td style="padding:10px; text-align:center;">Quetta</td>
+    </tr>
+
+</table>
+
+<br><br>
+
+<div style="text-align:center;">
+    <button onclick="showStudentInfo()" style="padding:10px 20px; font-size:16px;">Show Student Info</button>
+    <button onclick="showLabInfo()" style="padding:10px 20px; font-size:16px;">Show Lab Info</button>
+    <button onclick="customGreeting()" style="padding:10px 20px; font-size:16px;">Custom Greeting</button>
+</div>
+
+<script>
+    function showStudentInfo() {
+        console.log("Displaying student information...");
+        alert("This webpage displays student records in an HTML table.");
+    }
+
+    function showLabInfo() {
+        console.log("Displaying lab information...");
+        alert("Lab 11 covers HTML, CSS, and a basic introduction to JavaScript.");
+    }
+
+    function customGreeting() {
+        alert("Hi! Muhammad Abdullah");
+    }
+</script>
+
+</body>
+</html>
